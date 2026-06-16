@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#121212"/>
+  <!-- paper -->
+  <rect x="14" y="10" width="36" height="44" rx="3" fill="#1e1e1e" stroke="#4a9eff" stroke-width="1.5"/>
+  <!-- lines -->
+  <line x1="22" y1="24" x2="44" y2="24" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="22" y1="32" x2="44" y2="32" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="22" y1="40" x2="38" y2="40" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- pen -->
+  <path d="M38 8L52 22l-4 4L34 12z" fill="#4a9eff"/>
+  <path d="M34 12l-3 3 4 4 3-3z" fill="#3a7edb"/>
+  <!-- pen tip -->
+  <path d="M31 15l-2 2 4 4 2-2z" fill="#e0e0e0"/>
+  <!-- clip -->
+  <rect x="44" y="8" width="3" height="10" rx="1.5" fill="#2a2a2a" stroke="#4a9eff" stroke-width="0.8"/>
+</svg>
